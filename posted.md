@@ -49,3 +49,8 @@ NOTE 24 Nov: from 27 Nov one post EVERY day at 21:00; 031 (wolf) posted 23 Nov; 
 044 | slow_is_still_moving | SKETCH · FOOTPRINTS | 2026-12-02T21:00:00Z | SLOW IS STILL MOVING — walks beside a snail, footprints and step count, walks on  SERVICE
 045 | small_wins | SKETCH · FLAGS | 2026-12-03T21:00:00Z | SMALL WINS ARE STILL WINS — got up, water, outside; three flags and a jump
 NOTE 26 Nov: batch upload_media with 3 file_urls uploaded only the first (others: "You cannot mix photos, videos, and GIFs within the same post"); 044 and 045 were uploaded one per call. Upload ONE video per upload_media call unless the owner finds a batch fix.
+046 | start_over | SKETCH · SCRIBBLE | 2026-12-04T21:00:00Z | YOU'RE ALLOWED TO START OVER — wipes a tangled scribble, clean line, walks on
+047 | ask_for_help | SKETCH · LIFT | 2026-12-05T21:00:00Z | ASK FOR HELP — block too heavy, a sketched friend arrives, they lift it together
+048 | roots_first | SKETCH · CUTAWAY | 2026-12-06T21:00:00Z | ROOTS FIRST — nothing showing, roots spread underground, sprout breaks through  SERVICE
+049 | kind_words | SKETCH · BUBBLE | 2026-12-07T21:00:00Z | BE KIND TO YOU — "I'm useless" crumples, "I'm learning" takes its place
+NOTE 30 Nov: 046-049 uploaded one per upload_media call (8 calls = 16 Zapier tasks); create_post used params workspace_id, account_ids, state, scheduled_at, media_ids, text; all returned complete with no failures. No auto-comment.
