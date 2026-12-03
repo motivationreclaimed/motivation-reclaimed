@@ -54,3 +54,7 @@ NOTE 26 Nov: batch upload_media with 3 file_urls uploaded only the first (others
 048 | roots_first | SKETCH · CUTAWAY | 2026-12-06T21:00:00Z | ROOTS FIRST — nothing showing, roots spread underground, sprout breaks through  SERVICE
 049 | kind_words | SKETCH · BUBBLE | 2026-12-07T21:00:00Z | BE KIND TO YOU — "I'm useless" crumples, "I'm learning" takes its place
 NOTE 30 Nov: 046-049 uploaded one per upload_media call (8 calls = 16 Zapier tasks); create_post used params workspace_id, account_ids, state, scheduled_at, media_ids, text; all returned complete with no failures. No auto-comment.
+050 | long_way_round | SKETCH · PATH | 2026-12-08T21:00:00Z | THERE'S ANOTHER WAY — wall blocks him, a longer path draws itself over it, arms up
+051 | done_this_before | SKETCH · PAST CLOUDS | 2026-12-09T21:00:00Z | YOU'VE DONE THIS BEFORE — new cloud, looks back at past ones turning to sun, walks on
+052 | one_light | SKETCH · CANDLE | 2026-12-10T21:00:00Z | START WITH ONE LIGHT — sits in the dark, lights a candle, the dark shrinks
+NOTE 3 Dec: 050-052 uploaded one per upload_media call (jsDelivr, Zapier server "Zapier"); all scheduled to all three accounts, no failures.
